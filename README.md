@@ -23,3 +23,7 @@ If you want to extend the grammar in order to add more forms/macros, refer to [H
 
 - [Fennel language reference](https://fennel-lang.org/reference)
 - [Original tree-sitter-fennel parser](https://github.com/TravonteD/tree-sitter-fennel)
+
+## Support
+
+If this project saves you time, you can support its development on [Ko-fi](https://ko-fi.com/vanstabholme).
