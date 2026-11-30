@@ -26,4 +26,6 @@ If you want to extend the grammar in order to add more forms/macros, refer to [H
 
 ## Support
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/vanstabholme)
+
 If this project saves you time, you can support its development on [Ko-fi](https://ko-fi.com/vanstabholme).
